@@ -1,11 +1,11 @@
 {
-  "ver": "2.94",
-  "notas": "Elija el tipo de obra (ANPE, licitación pública, AEVIVIENDA o construcción privada) y descargue juntos los formularios que le corresponden. Incluye el cronograma de ejecución de la 2.93.",
+  "ver": "2.96",
+  "notas": "Al abrir T-REX o una obra ya están elegidas todas las bases de datos, sin marcarlas una por una. Botón nuevo «Buscar cliente», al lado de Ayuda: próximamente.",
   "asar": {
     "url": "https://raw.githubusercontent.com/reynaldosuarez63/t-rex-descargas/main/app.asar",
-    "sha256": "309d3d3e894166bffb971fe21b2a82e320609e70b116329f29ea6900ab7a83ed"
+    "sha256": "53f67ef109945faf9aa261e565e56615f4e93f6abcb2e6e533c7b54fb00f6895"
   },
   "instalador": {
-    "url": "https://github.com/reynaldosuarez63/t-rex-descargas/releases/download/v2.94/T-REX_Setup_2.94.exe"
+    "url": "https://github.com/reynaldosuarez63/t-rex-descargas/releases/download/v2.96/T-REX_Setup_2.96.exe"
   }
 }
