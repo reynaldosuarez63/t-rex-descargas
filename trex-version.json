@@ -1,11 +1,11 @@
 {
-  "ver": "2.86",
-  "notas": "Mejoras en el control de cuentas (una cuenta por correo y por celular).",
+  "ver": "2.85",
+  "notas": "Mejoras de seguridad y de cuentas de usuario.",
   "asar": {
     "url": "https://raw.githubusercontent.com/reynaldosuarez63/t-rex-descargas/main/app.asar",
-    "sha256": "fb868d1ff0d757ce6f708d9e05e815ebe65aed2fe7988439aaead2c36848c8e3"
+    "sha256": "6509f1b9c268e3be922d0fd1f6f18f3702cca45c9c6ca6d7dba44cb1fbc89183"
   },
   "instalador": {
-    "url": "https://github.com/reynaldosuarez63/t-rex-descargas/releases/download/v2.86/T-REX_Setup_2.86.exe"
+    "url": "https://github.com/reynaldosuarez63/t-rex-descargas/releases/download/v2.85/T-REX_Setup_2.85.exe"
   }
 }
