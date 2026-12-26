@@ -1,11 +1,11 @@
 {
-  "ver": "2.98",
-  "notas": "Corrige la actualización: la versión nueva se instala sola al cerrar o reiniciar T-REX.",
+  "ver": "2.99",
+  "notas": "T-REX se actualiza solo: baja la versión nueva y la instala al cerrar o al pulsar Reiniciar ahora.",
   "asar": {
     "url": "https://raw.githubusercontent.com/reynaldosuarez63/t-rex-descargas/main/app.asar",
-    "sha256": "6c6d1816e4e62f7b912f60459b47b4799dd3f2330ffbe1642679512b3ab491d7"
+    "sha256": "8169cd1acc6c1376f63673663a5fbc3bae429473a6e18542e26e447942b529a0"
   },
   "instalador": {
-    "url": "https://github.com/reynaldosuarez63/t-rex-descargas/releases/download/v2.98/T-REX_Setup_2.98.exe"
+    "url": "https://github.com/reynaldosuarez63/t-rex-descargas/releases/download/v2.99/T-REX_Setup_2.99.exe"
   }
 }
