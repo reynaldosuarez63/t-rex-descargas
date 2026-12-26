@@ -1,11 +1,11 @@
 {
-  "ver": "2.90",
-  "notas": "Botón Ayuda nuevo: escriba qué quiere hacer y T-REX abre esa ventana. El cronograma sigue el orden de la obra y puede ocultar columnas.",
+  "ver": "2.91",
+  "notas": "Se actualiza y se instala sin tener que cerrar Claude ni ChatGPT.",
   "asar": {
     "url": "https://raw.githubusercontent.com/reynaldosuarez63/t-rex-descargas/main/app.asar",
-    "sha256": "cfdb610a59e5d872934441baccfd01afde20434c26d45ed7aa82f0e800506836"
+    "sha256": "78459496c0cdf1b9ab272c84d6994179aab443ac6408fab89c4880065358f0b3"
   },
   "instalador": {
-    "url": "https://github.com/reynaldosuarez63/t-rex-descargas/releases/download/v2.90/T-REX_Setup_2.90.exe"
+    "url": "https://github.com/reynaldosuarez63/t-rex-descargas/releases/download/v2.91/T-REX_Setup_2.91.exe"
   }
 }
