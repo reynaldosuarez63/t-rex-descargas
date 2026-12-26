@@ -1,11 +1,11 @@
 {
-  "ver": "2.97",
-  "notas": "Ayuda ahora es roja y más visible: le enseña paso a paso. «Buscar proveedores» queda a su lado, siempre en la misma fila (próximamente). Se quitó «Decimales en pantalla»: la tabla muestra los decimales del proyecto.",
+  "ver": "2.98",
+  "notas": "Corrige la actualización: la versión nueva se instala sola al cerrar o reiniciar T-REX.",
   "asar": {
     "url": "https://raw.githubusercontent.com/reynaldosuarez63/t-rex-descargas/main/app.asar",
-    "sha256": "79e5b36e5824991a534c0f20ac942f1de012eb31f41e1fedcd5ff332bce8ae3f"
+    "sha256": "6c6d1816e4e62f7b912f60459b47b4799dd3f2330ffbe1642679512b3ab491d7"
   },
   "instalador": {
-    "url": "https://github.com/reynaldosuarez63/t-rex-descargas/releases/download/v2.97/T-REX_Setup_2.97.exe"
+    "url": "https://github.com/reynaldosuarez63/t-rex-descargas/releases/download/v2.98/T-REX_Setup_2.98.exe"
   }
 }
