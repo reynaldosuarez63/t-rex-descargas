@@ -1,11 +1,11 @@
 {
-  "ver": "3.00",
-  "notas": "Mejoras internas en «Buscar proveedores» (próximamente).",
+  "ver": "3.01",
+  "notas": "Al guardar su obra se guarda también su base de datos, con el mismo nombre y en un solo paso. Nuevo: dos obras de ejemplo, Mizque y Río Seco, para ver cómo se hace todo. En el cronograma, los nombres largos se leen completos.",
   "asar": {
     "url": "https://raw.githubusercontent.com/reynaldosuarez63/t-rex-descargas/main/app.asar",
-    "sha256": "ba4e32e569ca85b3a5c566639eae6eacf3a9d54c47204ab35e897b3b73993b12"
+    "sha256": "51b2bbde3a1ee6bd24fffe80798fec9e392aa1e517a758fb54bf7a797bd42d94"
   },
   "instalador": {
-    "url": "https://github.com/reynaldosuarez63/t-rex-descargas/releases/download/v3.00/T-REX_Setup_3.00.exe"
+    "url": "https://github.com/reynaldosuarez63/t-rex-descargas/releases/download/v2.99/T-REX_Setup_2.99.exe"
   }
 }
