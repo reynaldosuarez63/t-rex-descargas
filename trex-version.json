@@ -1,11 +1,11 @@
 {
-  "ver": "2.85",
-  "notas": "Mejoras de seguridad y de cuentas de usuario.",
+  "ver": "2.87",
+  "notas": "Franja de registro gratis y mejoras de cuentas.",
   "asar": {
     "url": "https://raw.githubusercontent.com/reynaldosuarez63/t-rex-descargas/main/app.asar",
-    "sha256": "6509f1b9c268e3be922d0fd1f6f18f3702cca45c9c6ca6d7dba44cb1fbc89183"
+    "sha256": "41000cfdccfbd2ded00cca300ed932a0ef98cf2004f9951bf7fe35436c1faaa5"
   },
   "instalador": {
-    "url": "https://github.com/reynaldosuarez63/t-rex-descargas/releases/download/v2.85/T-REX_Setup_2.85.exe"
+    "url": "https://github.com/reynaldosuarez63/t-rex-descargas/releases/download/v2.87/T-REX_Setup_2.87.exe"
   }
 }
