@@ -1,11 +1,11 @@
 {
-  "ver": "2.93",
-  "notas": "Nuevo cronograma de ejecución, junto a la planilla de avance: escriba el avance de cada ítem en dinero o en % y su barra se va pintando.",
+  "ver": "2.94",
+  "notas": "Elija el tipo de obra (ANPE, licitación pública, AEVIVIENDA o construcción privada) y descargue juntos los formularios que le corresponden. Incluye el cronograma de ejecución de la 2.93.",
   "asar": {
     "url": "https://raw.githubusercontent.com/reynaldosuarez63/t-rex-descargas/main/app.asar",
-    "sha256": "ccd628dd1d96b509473ffbdbe409c1f36967b168b3d783e22daf85846957f902"
+    "sha256": "309d3d3e894166bffb971fe21b2a82e320609e70b116329f29ea6900ab7a83ed"
   },
   "instalador": {
-    "url": "https://github.com/reynaldosuarez63/t-rex-descargas/releases/download/v2.93/T-REX_Setup_2.93.exe"
+    "url": "https://github.com/reynaldosuarez63/t-rex-descargas/releases/download/v2.94/T-REX_Setup_2.94.exe"
   }
 }
