@@ -1,11 +1,11 @@
 {
-  "ver": "2.88",
-  "notas": "Mejoras de cuentas y de la actualización automática.",
+  "ver": "2.89",
+  "notas": "Cronograma nuevo: mueva las barras y enlace las tareas con el mouse. «Actualizar T-REX» está en AYUDA y el aviso sale cada vez que abre.",
   "asar": {
     "url": "https://raw.githubusercontent.com/reynaldosuarez63/t-rex-descargas/main/app.asar",
-    "sha256": "698d6ddc99c166e42305ab3499d69cfd2d184a2fc8c9b5cbe76876c2855348d9"
+    "sha256": "aa313107c4d2e65ee56d88a3f54456ec2274c9565b3490d1b4d2f73c8d3be7be"
   },
   "instalador": {
-    "url": "https://github.com/reynaldosuarez63/t-rex-descargas/releases/download/v2.88/T-REX_Setup_2.88.exe"
+    "url": "https://github.com/reynaldosuarez63/t-rex-descargas/releases/download/v2.89/T-REX_Setup_2.89.exe"
   }
 }
