@@ -1,11 +1,11 @@
 {
-  "ver": "2.96",
-  "notas": "Al abrir T-REX o una obra ya están elegidas todas las bases de datos, sin marcarlas una por una. Botón nuevo «Buscar cliente», al lado de Ayuda: próximamente.",
+  "ver": "2.97",
+  "notas": "Ayuda ahora es roja y más visible: le enseña paso a paso. «Buscar proveedores» queda a su lado, siempre en la misma fila (próximamente). Se quitó «Decimales en pantalla»: la tabla muestra los decimales del proyecto.",
   "asar": {
     "url": "https://raw.githubusercontent.com/reynaldosuarez63/t-rex-descargas/main/app.asar",
-    "sha256": "53f67ef109945faf9aa261e565e56615f4e93f6abcb2e6e533c7b54fb00f6895"
+    "sha256": "79e5b36e5824991a534c0f20ac942f1de012eb31f41e1fedcd5ff332bce8ae3f"
   },
   "instalador": {
-    "url": "https://github.com/reynaldosuarez63/t-rex-descargas/releases/download/v2.96/T-REX_Setup_2.96.exe"
+    "url": "https://github.com/reynaldosuarez63/t-rex-descargas/releases/download/v2.97/T-REX_Setup_2.97.exe"
   }
 }
