@@ -1,11 +1,11 @@
 {
-  "ver": "2.89",
-  "notas": "Cronograma nuevo: mueva las barras y enlace las tareas con el mouse. «Actualizar T-REX» está en AYUDA y el aviso sale cada vez que abre.",
+  "ver": "2.90",
+  "notas": "Botón Ayuda nuevo: escriba qué quiere hacer y T-REX abre esa ventana. El cronograma sigue el orden de la obra y puede ocultar columnas.",
   "asar": {
     "url": "https://raw.githubusercontent.com/reynaldosuarez63/t-rex-descargas/main/app.asar",
-    "sha256": "aa313107c4d2e65ee56d88a3f54456ec2274c9565b3490d1b4d2f73c8d3be7be"
+    "sha256": "cfdb610a59e5d872934441baccfd01afde20434c26d45ed7aa82f0e800506836"
   },
   "instalador": {
-    "url": "https://github.com/reynaldosuarez63/t-rex-descargas/releases/download/v2.89/T-REX_Setup_2.89.exe"
+    "url": "https://github.com/reynaldosuarez63/t-rex-descargas/releases/download/v2.90/T-REX_Setup_2.90.exe"
   }
 }
