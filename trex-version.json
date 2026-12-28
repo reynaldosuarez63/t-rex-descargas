@@ -1,9 +1,9 @@
 {
-  "ver": "3.02",
-  "notas": "En Insumos, el botón «Mín y máx» avisa que estará pronto disponible. En «Acerca de» figura el autor de T-REX. Incluye lo de la 3.01: la obra y su base se guardan juntas con el mismo nombre, y dos obras de ejemplo.",
+  "ver": "3.03",
+  "notas": "El aviso de actualización sale en el centro de la pantalla al abrir T-REX, con el botón «Actualizar ahora». Si la versión nueva ya se había bajado, queda lista al momento. Además, ChatGPT ya no abre la ventana de T-REX al conectarse.",
   "asar": {
     "url": "https://raw.githubusercontent.com/reynaldosuarez63/t-rex-descargas/main/app.asar",
-    "sha256": "9714d30b8d48e966031d36c95922f8a01e0116660bd02cbfb8df8a7b84e7a4da"
+    "sha256": "03c2e19f3b6905dac5aa1ae733b9dbe689db853469940948ea2cc318372667c1"
   },
   "instalador": {
     "url": "https://github.com/reynaldosuarez63/t-rex-descargas/releases/download/v2.99/T-REX_Setup_2.99.exe"
