@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="es-BO">
+<head>
+<meta charset="utf-8">
+<title>T-REX, presupuestos de obra</title>
+<meta name="description" content="Página de presentación de T-REX, programa para Windows de presupuestos de obra en Bolivia: precios unitarios, cronograma, formularios B-1 a B-5 y planillas de avance. Muestra capturas, funciones, manual, espacio para proveedores, descarga gratuita y contacto por WhatsApp o correo.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#0b2239">
+<link rel="icon" type="image/png" href="img/icono.png">
+<style>
+@font-face{font-family:Archivo;src:url(img/archivo.woff2) format("woff2");font-weight:100 900;font-stretch:62% 125%;font-display:swap}
+:root{color-scheme:light;--navy:#0b2239;--navy2:#15385a;--ink:#10263b;--mut:#4d6072;--or:#ff7a1a;--or2:#c94f00;--sky:#e6f0f8;--line:#d3dfe9;--bg:#fff}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:84px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Archivo,"Segoe UI",Arial,sans-serif;overflow-x:clip}
+img{max-width:100%;height:auto;display:block}
+h1,h2,h3{font-stretch:112%;font-weight:800;line-height:1.08;margin:0;text-wrap:balance}
+h2{font-size:clamp(29px,3.8vw,44px)}h3{font-size:20px;font-stretch:106%;font-weight:750;line-height:1.25}
+p{margin:0;max-width:62ch}a{color:inherit}
+.w{max-width:1240px;margin:0 auto;padding:0 clamp(18px,4vw,40px)}
+section{padding:clamp(56px,8vw,104px) 0}
+.sub{color:var(--mut);font-size:18px;margin-top:16px}
+header{position:sticky;top:0;z-index:9;background:var(--navy);color:#fff}
+header .w{display:flex;align-items:center;gap:26px;height:68px}
+.logo{display:flex;align-items:center;gap:10px;font-weight:850;font-stretch:122%;font-size:21px;text-decoration:none}
+.logo img{width:38px;height:38px;background:#fff;border-radius:11px;padding:3px}
+nav{display:flex;gap:4px;margin-left:auto}
+nav a{text-decoration:none;font-size:15.5px;font-weight:550;padding:10px 13px;border-radius:12px}
+nav a:hover,nav a[aria-current]{background:var(--navy2)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:50px;padding:0 24px;border-radius:16px;font:700 16.5px/1.2 Archivo,"Segoe UI",sans-serif;text-decoration:none;border:0;background:var(--or);color:#1d0d00}
+a.btn:hover{background:#ff9140}.btn.off{background:#fff;color:var(--ink);box-shadow:inset 0 0 0 2px var(--line)}
+.btn.off small{flex:none;background:var(--sky);border-radius:9px;padding:4px 9px;font-size:13.5px;font-weight:650}
+.btn.lin{background:transparent;color:#fff;box-shadow:inset 0 0 0 2px #4b6c8b}a.btn.lin:hover{background:var(--navy2)}
+:focus-visible{outline:3px solid var(--or);outline-offset:3px;border-radius:12px}
+footer{background:var(--navy);color:#c6d5e3;font-size:15px;padding:44px 0}
+footer .w{display:flex;flex-wrap:wrap;gap:20px 40px;align-items:center;justify-content:space-between}
+footer .logo{color:#fff}footer p{max-width:72ch}
+@media(max-width:420px){nav{justify-content:space-between;gap:0}nav a{font-size:13.5px!important;padding:12px 4px!important}.btn.off{padding:0 14px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+@media(max-width:760px){header .w{height:auto;flex-wrap:wrap;gap:0 12px;padding-top:10px;padding-bottom:6px}nav{margin:0 -8px;width:calc(100% + 16px);overflow-x:auto;scrollbar-width:none}nav a{flex:none;padding:10px 8px;font-size:15px}html{scroll-padding-top:120px}}
+.hero{background:var(--navy);color:#fff;padding:clamp(44px,6vw,84px) 0 0;position:relative;overflow:hidden}
+.hero::before{content:"";position:absolute;left:0;right:0;bottom:0;height:clamp(90px,17vw,250px);background:var(--or)}
+.hero .w{position:relative}
+.ht{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:24px 64px;align-items:end}
+h1{font-size:clamp(35px,5vw,60px)}
+.hero p{font-size:18.5px;color:#d4e1ed}.cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:24px}
+.shot{border-radius:20px;overflow:hidden;background:#fff}
+.hero .shot{margin-top:clamp(34px,5vw,60px);box-shadow:0 24px 60px #04101d73;border-radius:22px 22px 0 0}
+.pie{font-size:14px;color:var(--mut);margin-top:14px}
+.pasos{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:40px 0;margin-top:44px;padding:0;list-style:none}
+.pasos li{padding:26px 26px 0 0;border-top:6px solid var(--navy);position:relative}
+.pasos li::before{content:"";position:absolute;top:-14px;left:0;width:22px;height:22px;border-radius:50%;background:var(--or);border:5px solid #fff;box-sizing:border-box;box-shadow:0 0 0 3px var(--navy)}
+.pasos p{color:var(--mut);font-size:16px;margin-top:8px}
+.f{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.55fr);gap:28px clamp(28px,5vw,72px);align-items:center}
+.f+.f{margin-top:clamp(56px,8vw,104px)}.f.r{grid-template-columns:minmax(0,1.55fr) minmax(0,1fr)}.f.r>.marco{order:-1}
+.f h2{font-size:clamp(26px,3vw,36px)}.f p{color:var(--mut);margin-top:16px}
+.f ul{margin:18px 0 0;padding:0;list-style:none}.f li{padding:9px 0 9px 30px;position:relative;border-top:1px solid var(--line)}
+.f li::before{content:"";position:absolute;left:3px;top:17px;width:12px;height:12px;border-radius:4px;background:var(--or)}
+.marco{background:var(--sky);border-radius:28px;padding:clamp(12px,2.2vw,28px)}.marco .shot{box-shadow:0 10px 30px #0b22391f;border-radius:14px}
+.mas{background:var(--sky)}.mg{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:34px 44px;margin-top:44px}
+.mg p{font-size:16px;color:var(--mut);margin-top:6px}
+.man{background:var(--or);color:#1d0d00}.man .w{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:32px 64px;align-items:center}
+.man p{font-size:18px;margin-top:16px}.man .btn{background:var(--navy);color:#fff;margin-top:24px}.man a.btn:hover{background:var(--navy2)}
+.gl{display:grid;grid-template-columns:1fr 1fr;gap:10px}.gl a{background:#fff;color:var(--ink);border-radius:16px;padding:16px 18px;text-decoration:none;font-weight:650;line-height:1.3}.gl a:hover{background:var(--sky)}
+.prov .w{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:28px 72px}
+.prov dl{margin:0}.prov dt{font-weight:750;font-size:19px}.prov dd{margin:4px 0 0;color:var(--mut)}.prov dl div{padding:20px 0;border-top:1px solid var(--line)}.prov dl div:first-child{border-top:0;padding-top:4px}
+.desc{background:var(--navy);color:#fff}.dg{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:20px}
+.dg>div{background:var(--navy2);border-radius:28px;padding:clamp(26px,4vw,48px)}.dg h2{font-size:clamp(26px,3vw,36px)}.dg p{color:#d4e1ed;margin:14px 0 24px}
+ol.ins{margin:26px 0 0;padding-left:22px;color:#d4e1ed}ol.ins li{padding:5px 0 5px 4px}ol.ins li::marker{font-weight:750;color:var(--or)}.dg .chi{font-size:15.5px;margin:18px 0 0}
+#datos{display:flex;flex-wrap:wrap;gap:12px}
+.solo{display:none}
+@media(max-width:900px){.ht,.f,.f.r,.man .w,.prov .w,.dg{grid-template-columns:minmax(0,1fr)}.f.r>.marco{order:0}.pasos,.mg{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:560px){.pasos,.mg{grid-template-columns:minmax(0,1fr)}.pasos{gap:0}.pasos li{border-top:0;border-left:6px solid var(--navy);padding:0 0 26px 26px}.pasos li::before{top:0;left:-14px}.gl{grid-template-columns:1fr}.btn{width:100%}.f .marco{margin:0 -6px}}
+</style>
+</head>
+<body>
+<header><div class="w"><a class="logo" href="index.html"><img src="img/icono.png" alt="" width="38" height="38">T-REX</a><nav aria-label="Principal"><a href="#funciones">Funciones</a><a href="manual.html">Manual</a><a href="#proveedores">Proveedores</a><a href="#descargar">Descargar</a><a href="#contacto">Contacto</a></nav></div></header>
+<main>
+<section class="hero"><div class="w"><div class="ht"><h1>El presupuesto de su obra, de los precios a la planilla</h1><div><p>T-REX es un programa para Windows hecho para ingenieros, arquitectos y constructores de Bolivia. Precios unitarios, cronograma, formularios y avance en un solo lugar.</p><div class="cta"><a class="btn" href="#descargar">Descargar gratis</a><a class="btn lin" href="manual.html">Leer el manual</a></div></div></div>
+<div class="shot"><picture><source media="(max-width:640px)" srcset="img/principal-movil.webp" width="1100" height="923"><img src="img/principal.webp" width="2000" height="1125" alt="Pantalla principal de T-REX con el presupuesto de una vivienda de ejemplo"></picture></div></div></section>
+<section><div class="w"><h2>Una obra, un solo archivo</h2><p class="sub">Escriba los datos una vez. El presupuesto, el cronograma, los formularios y las planillas salen de ahí.</p><ol class="pasos"><li><h3>Arme los módulos</h3><p>Obra gruesa, obra fina, instalaciones: cada parte tiene su pestaña.</p></li><li><h3>Ponga ítems y precios</h3><p>Créelos, tráigalos de sus obras o péguelos desde Excel.</p></li><li><h3>Planifique</h3><p>Convierta el presupuesto en cronograma y revise el plazo.</p></li><li><h3>Presente y controle</h3><p>Imprima los formularios y siga el avance con planillas.</p></li></ol></div></section>
+<section id="funciones" style="padding-top:0"><div class="w"><div class="f "><div><h2>Sepa de dónde sale cada precio</h2><p>El análisis muestra materiales, mano de obra, equipo e incidencias en una sola ventana. Cambie un rendimiento o un precio y el total se recalcula.</p><ul><li>Cargas sociales, IVA, gastos generales, utilidad e IT</li><li>El precio de un insumo se cambia una vez y vale para toda la obra</li><li>Ajuste a un precio unitario fijo cuando ya sabe a cuánto debe llegar</li></ul></div><div class="marco"><div class="shot"><img src="img/analisis.webp" width="1767" height="1262" alt="Ventana de análisis de precio unitario de una columna de hormigón armado, con insumos e incidencias" loading=lazy></div></div></div><div class="f r"><div><h2>Del presupuesto al cronograma</h2><p>T-REX crea una tarea por ítem y calcula su duración con el rendimiento de la mano de obra. Usted une las tareas y ve qué no se puede atrasar.</p><ul><li>Ruta crítica en rojo y holguras a la vista</li><li>Días calendario o hábiles, con o sin feriados</li><li>Exporta a MS Project y también abre sus archivos .xml</li></ul></div><div class="marco"><div class="shot"><img src="img/cronograma.webp" width="1900" height="826" alt="Cronograma de obra con barras, ruta crítica en rojo y predecesoras" loading=lazy></div></div></div><div class="f "><div><h2>Revise antes de presentar</h2><p>Elija el tipo de obra (ANPE, licitación pública, AEVIVIENDA o privada) y T-REX marca los formularios que corresponden. Antes de imprimir los compara entre sí y le dice qué falta.</p><ul><li>Marca cada formulario: Bien, Confirmar o Corregir</li><li>Un botón lo lleva al lugar del error</li><li>Compare siempre con su DBC: la entidad puede pedir algo distinto</li></ul></div><div class="marco"><div class="shot"><img src="img/revision.webp" width="1219" height="884" alt="Revisión de los formularios B-1 a B-5 que indica un punto por corregir" loading=lazy></div></div></div><div class="f r"><div><h2>Controle el avance y las planillas</h2><p>Llene la planilla por cantidad ejecutada o por monto. El acumulado, el porcentaje y el saldo se calculan solos, y de ahí salen la planilla de pago y la curva S.</p><ul><li>Cada planilla aprobada queda fija en su columna</li><li>Avisa si un ítem se pasa de lo contratado</li><li>Imprime una planilla o el cuadro con todas</li></ul></div><div class="marco"><div class="shot"><img src="img/planilla.webp" width="1800" height="990" alt="Planilla de avance número 2 con cantidades, acumulado, avance y saldo" loading=lazy></div></div></div><p class="pie">Las capturas son de T-REX 3.03 con una vivienda inventada. Sus precios son solo de muestra.</p></div></section>
+<section class="mas"><div class="w"><h2>También le ahorra trabajo en esto</h2><div class="mg"><div><h3>Lee su DBC</h3><p>Abra el Word o PDF que bajó del SICOES. T-REX busca los ítems, el plazo, los desembolsos y el personal, y usted revisa antes de cargarlos. No lee documentos escaneados.</p></div><div><h3>Cantidades desde BIM</h3><p>Lee modelos IFC de Revit o ArchiCAD y suma muros, losas, columnas, puertas y más.</p></div><div><h3>Materiales por mes</h3><p>Le dice cuánto cemento, fierro o ladrillo pedir y para cuándo, según su cronograma.</p></div><div><h3>Libro de obra con fotos</h3><p>Un parte por día con clima, personal, equipo y trabajos. Se imprime por día o por mes.</p></div><div><h3>Guarda solo</h3><p>Hace una copia cada 2 minutos si hubo cambios y otra al cerrar. Puede volver a una versión anterior.</p></div><div><h3>Excel con fórmulas</h3><p>El libro sale con presupuesto, análisis e insumos enlazados entre sí.</p></div><div><h3>Dólar del BCB</h3><p>Con internet, T-REX lee el valor oficial. El tipo de cambio de su obra no cambia sin su permiso.</p></div><div><h3>Candados</h3><p>El ítem o módulo que ya revisó no se cambia ni se borra por error.</p></div><div><h3>Organigrama</h3><p>Arme el del personal con plantillas y bájelo en PDF o como imagen.</p></div></div></div></section>
+<section class="man"><div class="w"><div><h2>Un manual que va paso a paso</h2><p>108 guías cortas con buscador. Son las que trae el programa al pulsar F1.</p><a class="btn" href="manual.html">Abrir el manual</a></div><div class="gl"><a href="manual.html#primero">Hacer un presupuesto de principio a fin</a><a href="manual.html#dbc">Leer un DBC completo (Word o PDF)</a><a href="manual.html#crono">Hacer el cronograma de la obra</a><a href="manual.html#revisar">Revisar antes de presentar</a><a href="manual.html#excel">Pasar el presupuesto a Excel</a><a href="manual.html#avance">Llenar una planilla de avance por cantidad</a></div></div></section>
+<section class="prov" id="proveedores"><div class="w"><div><h2>¿Vende materiales de construcción?</h2><p class="sub">Queremos que T-REX siga gratis para quien hace presupuestos y que lo sostengan las empresas del rubro. Estamos preparando un espacio para que los proveedores muestren sus productos dentro del programa.</p></div><dl><div><dt>Para qué empresas</dt><dd>Cemento, fierro, ladrillo, cubiertas, instalaciones, acabados, herramientas y alquiler de equipo.</dd></div><div><dt>En qué momento</dt><dd>Cuando el constructor está eligiendo materiales y precios para su obra.</dd></div><div><dt>Cómo participar</dt><dd>Todavía no está abierto. Si le interesa, escríbanos y le avisaremos cuando empiece. <a href="#contacto">Ir a contacto</a></dd></div></dl></div></section>
+<section class="desc"><div class="w dg"><div id="descargar"><h2>Descargar T&#8209;REX gratis</h2><p>Para Windows 10 u 11 de 64 bits. El archivo pesa 108 MB. Cada cuenta es gratis por 1 año desde el registro y luego se pide la renovación.</p><a class="btn" href="https://github.com/reynaldosuarez63/t-rex-descargas/releases/download/v2.99/T-REX_Setup_2.99.exe">Descargar para Windows</a><ol class="ins"><li>Abra el archivo descargado y elija la carpeta. Si Windows muestra un aviso azul, es porque el instalador no tiene firma digital: pulse «Más información» y «Ejecutar de todas formas».</li><li>Conéctese a internet y regístrese con su nombre, profesión, celular, correo y una contraseña.</li><li>Deje que se actualice. Se instala la 2.99 y T-REX baja solo la versión más nueva.</li></ol><p class="chi">Después puede trabajar sin internet. Más o menos cada 15 días se conecta un momento para comprobar su cuenta. Sus obras se guardan en su computadora.</p></div><div id="contacto"><h2>Contacto</h2><p>Consultas, sugerencias y proveedores interesados.</p><div id="datos"><a class="btn" href="https://wa.me/59162540013">WhatsApp +591 62540013</a><a class="btn lin" href="mailto:reynaldosuarez63@gmail.com">reynaldosuarez63@gmail.com</a></div></div></div></section>
+</main>
+<footer><div class="w"><a class="logo" href="index.html"><img src="img/icono.png" alt="" width="38" height="38">T-REX</a><p>Presupuestos y planificación de obras. T-REX es un programa independiente: no pertenece a la AEVIVIENDA, al SICOES ni al Banco Central de Bolivia. Los nombres de otros programas son de sus dueños.</p></div></footer>
+</body>
+</html>
